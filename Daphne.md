@@ -81,7 +81,7 @@ Only one joystick is supported, player 1 only:
 | ![Select button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_select.png) | Insert coin |
 | ![Start button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_start.png) | Start game |
 | ![Hotkey](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_hotkey.png) | Quit |
-| ![Pagedown](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_l.png) | Quit (if hotkey not defined) |
+| ![Right shoulder](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_r.png) | Quit (if hotkey not defined) |
 
 ## Where can I find games ?
 Some games can be directly and legally downloaded by the **DaphneLoader** tool of the [Daphne's Windows distribution](<http://www.daphne-emu.com/site3/index_hi.php>).<br/>
