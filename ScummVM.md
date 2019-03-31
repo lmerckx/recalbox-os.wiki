@@ -45,7 +45,7 @@ Since Recalbox v6, the controls have been standardized in ScummVM:
 | ![Start button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_start.png) | ScummVM menu |
 | ![Left shoulder](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_l.png) | Game menu |
 | ![Up](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/dpad_up.png) | Up |
-| ![Right shoulder](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_r.png) + ![Up](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/dpad_up.png) | Up+Right (for Indy fights) |
+| ![Right shoulder](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_r.png) + ![Up](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/dpad_up.png) | Up+Right |
 | ![Down](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/dpad_down.png) | Down |
 | ![Right shoulder](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_r.png) + ![Down](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/dpad_down.png) | Down+Left |
 | ![Left](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/dpad_left.png) | Left |
