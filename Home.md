@@ -73,8 +73,9 @@ using this page http://www.dragons-lair-project.com/tech/dips/dle20.asp, indicat
 
 ## Joystick buttons
 Only one joystick is supported, player 1 only:
+
 | Control | Definition |
-|---------|------------|
+|:-------:|------------|
 | ![B Button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_b.png) | Action button |
 | ![Left joystick](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/joystick_left.png) | Direction |
 | ![Select button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_select.png) | Insert coin |
