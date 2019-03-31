@@ -71,7 +71,7 @@ using this page http://www.dragons-lair-project.com/tech/dips/dle20.asp, indicat
 - no test or diagnostics
 - game mode = standard
 
-## Joystick buttons
+## Controls
 Only one joystick is supported, player 1 only:
 
 | Control | Definition |
