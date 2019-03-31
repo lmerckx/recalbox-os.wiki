@@ -30,6 +30,21 @@ You can quit the game and get Scummvm options by using the *Ctrl* + *F5* shortcu
 ## Are all SCUMM Games compatible?
 Please see the [Compatibility List](<http://scummvm.org/compatibility/>) on the ScummVM website that contains an up to date list of which games work, and how well they work.
 
+## Controls
+Since Recalbox v6, the controls have been standardized in ScummVM:
+
+| Control | Definition |
+|:-------:|------------|
+| ![Left joystick](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/joystick_left.png) | Mouse cursor movement |
+| ![B Button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_b.png) | Standard action (left button of the mouse) |
+| ![A Button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_a.png) | Alternate action (right button of the mouse) |
+| ![Y Button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_y.png) | Skip dialog (period key) |
+| ![X Button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_x.png) | Skip cutscene (escape key) |
+| ![Select button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_select.png) | Virtual keyboard |
+| ![Start button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_start.png) | ScummVM menu |
+| ![Left shoulder](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_l.png) | Game menu |
+| ![Right shoulder](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_r.png) + ![Y Button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_y.png) | Pause (space key) |
+
 ## How to configure Roland MT-32 emulation for ScummVM games?
 ### Global Option
 First, you have to copy MT32 ROMs (**MT32_CONTROL.ROM** and **MT32_PCM.ROM**) in one directory, say for instance /recalbox/share/bios.
