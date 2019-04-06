@@ -18,12 +18,12 @@ You will find the complete [compatibility list](http://www.residualvm.org/compat
 But note that, for the moment, **Escape from Monkey Island** stuck after the introduction on RPI plateforms.
 
 ## Controls
-For games which were playable only with a mouse, the controls are the same than in ScummVM. Check that page for more information.
+For games which were only playable with a mouse (**Myst 3**), the controls are the same than in ScummVM. Check that page for more information.
 
 For games playable with joystick, controls are not standardized. Check this table for more information:
 
-| Control | Grim Fandango |
-|:-------:|---------------|
+| Control | **Grim Fandango** |
+|:-------:|-------------------|
 | ![Left joystick](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/joystick_left.png) | Move Manny | 
 | ![B Button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_b.png) | Look |
 | ![A Button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_a.png) | Use/Talk |
