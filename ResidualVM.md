@@ -22,8 +22,8 @@ For games which were only playable with a mouse (**Myst 3**), the controls are t
 
 For games playable with joystick, controls are not standardized. Check this table for more information:
 
-| Control | **Grim Fandango** |
-|:-------:|-------------------|
+| Control | Grim Fandango |
+|:-------:|---------------|
 | ![Left joystick](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/joystick_left.png) | Move Manny | 
 | ![B Button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_b.png) | Look |
 | ![A Button](https://github.com/lmerckx/recalbox-os/blob/master/wiki/images/controller/button_a.png) | Use/Talk |
